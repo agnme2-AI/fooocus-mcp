@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# Fooocus runtime (these exist inside Fooocus/, not in this repo)
+Fooocus/
+python_embeded/
+models/
+outputs/
+
+# Runtime artifacts
+.mcp_stop_signal
+.mcp_tmp_i2i/
+bridge_debug.log
+gen_crash.log
+multi_gen_output.log
+*.log
+server_out.log
+sse_*.log
+stdio_test.log
+sub_monitor.log
+startup_err.txt
+startup_log.txt
+test_*.json
+fooTASK.txt
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
